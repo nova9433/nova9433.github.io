@@ -1,0 +1,928 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9781次元动漫_次元动漫追番平台_正版动漫资源站</title>
+<meta name="description" content="9781次元动漫是专注二次元番剧与剧场版观赏的动漫资源站，提供新番情报、分集指引、声优资讯与同好社区讨论。">
+<meta name="keywords" content="9781次元动漫,次元动漫,动漫追番,新番情报,动漫资源站">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231f2a4d'/%3E%3Ctext x='32' y='42' font-size='26' text-anchor='middle' fill='%23ff8a5b' font-family='Arial'%3E97%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --navy:#1f2a4d;
+  --navy-deep:#141c36;
+  --violet:#6a4bd6;
+  --coral:#ff7a4d;
+  --sky:#4db4e8;
+  --paper:#f4f6fb;
+  --card:#ffffff;
+  --ink:#22283a;
+  --muted:#5c6479;
+  --line:#e2e7f2;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,42,77,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(.95rem,1.6vw,1rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:800;letter-spacing:.3px}
+h2{font-size:clamp(1.35rem,3vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2.1vw,1.25rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--sky);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(20,28,54,.94);
+  backdrop-filter:blur(10px);
+  color:#eef2fb;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:900;font-size:1.15rem;letter-spacing:.5px}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--coral),var(--violet));
+  display:grid;place-items:center;font-size:.85rem;color:#fff;
+}
+.logo span{color:var(--coral)}
+.nav-toggle{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);color:#fff;
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;font-size:.94rem;color:#dbe2f5;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:rgba(255,122,77,.18);color:#fff}
+.main-nav a.active{background:var(--coral);color:#141c36;font-weight:700}
+
+/* hero */
+.hero{
+  position:relative;color:#f3f6fd;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(106,75,214,.55),transparent 60%),
+    radial-gradient(760px 380px at 92% 8%,rgba(77,180,232,.42),transparent 62%),
+    linear-gradient(160deg,#1b2444,#141c36 60%);
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2.6rem,6vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% -10%;height:70%;
+  background:radial-gradient(closest-side,rgba(255,122,77,.2),transparent);
+  pointer-events:none;
+}
+.hero-grid{display:grid;gap:2rem;grid-template-columns:1fr;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.75rem,5vw,2.9rem);margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:var(--coral)}
+.hero p.lead{color:#c9d3ea;font-size:clamp(1rem,2vw,1.08rem);max-width:44ch}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.5rem;padding:0;list-style:none}
+.tag-row li{
+  font-size:.82rem;padding:.3rem .7rem;border-radius:999px;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);color:#dce4f7;
+}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  border:none;border-radius:12px;padding:.78rem 1.35rem;font-size:.98rem;font-weight:700;
+  font-family:inherit;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--coral),#ffa066);color:#181f36;box-shadow:0 10px 24px rgba(255,122,77,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(255,122,77,.42)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf0ff;border:1px solid rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.18)}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.14)}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.9rem 1rem;font-size:.86rem;color:#e8eeff;
+  background:linear-gradient(to top,rgba(10,15,30,.88),transparent);
+}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin-top:1.8rem}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:.8rem .9rem}
+.stat b{display:block;font-size:1.35rem;color:#fff}
+.stat span{font-size:.8rem;color:#aab6d3}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4rem) 0}
+.sec-head{max-width:64ch;margin-bottom:1.8rem}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.5px;
+  color:var(--violet);background:rgba(106,75,214,.1);padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.sec-head p{color:var(--muted);margin:0}
+.bg-alt{background:#fff;border-block:1px solid var(--line)}
+
+/* filters */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.chip-group{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.42rem .95rem;font-size:.88rem;cursor:pointer;font-family:inherit;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--violet);color:var(--violet)}
+.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff;font-weight:700}
+.search-box{display:flex;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.25rem .25rem .25rem .8rem;min-width:min(100%,260px)}
+.search-box input{border:none;outline:none;font-family:inherit;font-size:.92rem;flex:1;min-width:0;background:transparent;color:var(--ink)}
+.search-box button{border:none;background:var(--violet);color:#fff;border-radius:9px;padding:.5rem .8rem;font-size:.85rem;cursor:pointer;font-family:inherit}
+.no-result{
+  display:none;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);padding:2rem 1rem;margin-bottom:1rem;
+}
+
+/* cards */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(255px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cfd8ee}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e8ecf7}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .badge{
+  position:absolute;top:.6rem;left:.6rem;font-size:.72rem;font-weight:800;padding:.18rem .55rem;border-radius:7px;
+  background:rgba(20,28,54,.82);color:#ffd7c2;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1.05rem 1.05rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem}
+.card-body p{color:var(--muted);font-size:.9rem;margin:0}
+.card-meta{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.2rem}
+.pill{font-size:.74rem;background:var(--paper);border:1px solid var(--line);color:var(--muted);padding:.12rem .55rem;border-radius:999px}
+.card-actions{
+  display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.75rem;
+  border-top:1px dashed var(--line);
+}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.84rem;color:var(--muted);
+  background:transparent;border:1px solid transparent;border-radius:9px;padding:.32rem .55rem;cursor:pointer;font-family:inherit;
+  transition:background .2s,color .2s;
+}
+.act:hover{background:var(--paper);color:var(--navy)}
+.act.liked{color:#e8542f;background:#fff1ea;border-color:#ffd6c5;font-weight:700}
+.act.faved{color:#6a4bd6;background:#f0ebff;border-color:#dcd2ff;font-weight:700}
+.act .num{font-variant-numeric:tabular-nums}
+
+/* feature list */
+.feature-grid{display:grid;gap:1.2rem;grid-template-columns:1fr}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  display:flex;gap:1rem;transition:border-color .2s,transform .2s;
+}
+.feature:hover{border-color:var(--violet);transform:translateY(-3px)}
+.feature .ico{
+  flex:0 0 auto;width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.2rem;
+  background:linear-gradient(135deg,rgba(106,75,214,.15),rgba(255,122,77,.18));color:var(--navy);
+}
+.feature h3{margin-bottom:.3rem}
+.feature p{color:var(--muted);font-size:.92rem;margin:0}
+
+/* split block */
+.split{display:grid;gap:2rem;grid-template-columns:1fr;align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split figcaption{font-size:.82rem;color:var(--muted);padding:.7rem .9rem;background:#fff}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.check-list li{position:relative;padding-left:1.7rem;color:#3a4258;font-size:.95rem}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--violet);font-weight:900;
+}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;font-family:inherit;font-size:.98rem;font-weight:700;
+  color:var(--ink);padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--paper)}
+.faq-q .plus{color:var(--coral);font-size:1.35rem;line-height:1;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.93rem}
+.faq-a-inner{padding:0 1.1rem 1rem}
+
+/* opinion / news */
+.news{display:grid;gap:1rem;grid-template-columns:1fr}
+.news-item{
+  background:#fff;border-left:4px solid var(--coral);border-radius:12px;padding:1rem 1.1rem;
+  box-shadow:0 4px 16px rgba(31,42,77,.05);
+}
+.news-item time{font-size:.78rem;color:var(--violet);font-weight:700;letter-spacing:.5px}
+.news-item h3{font-size:1rem;margin:.35rem 0 .3rem}
+.news-item p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--navy),#2a3763 60%,#3a2b6d);
+  color:#eef2fb;border-radius:22px;padding:clamp(1.8rem,5vw,3rem);
+  text-align:center;position:relative;overflow:hidden;
+}
+.cta-band::before{
+  content:"";position:absolute;inset:-40% -10% auto auto;width:60%;height:180%;
+  background:radial-gradient(closest-side,rgba(77,180,232,.35),transparent);pointer-events:none;
+}
+.cta-band h2{color:#fff;position:relative}
+.cta-band p{color:#c8d2ec;max-width:52ch;margin-inline:auto;position:relative}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;margin-top:1.3rem;position:relative}
+
+/* footer */
+.site-footer{background:var(--navy-deep);color:#aeb9d6;padding:2.4rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:1fr}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem;font-size:.88rem}
+.site-footer a:hover{color:var(--coral)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8d99b8;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--navy);color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:.28s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(20,28,54,.6);display:none;place-items:center;z-index:90;padding:1.2rem;
+}
+.modal-backdrop.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.5rem;box-shadow:0 30px 70px rgba(0,0,0,.35);
+}
+.modal h3{margin-bottom:.5rem}
+.modal p{color:var(--muted);font-size:.93rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem}
+.modal-close{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.55rem 1rem;font-family:inherit;cursor:pointer;
+}
+.modal-ok{background:var(--violet);color:#fff;border:none;border-radius:10px;padding:.55rem 1.1rem;font-family:inherit;cursor:pointer;font-weight:700}
+
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--navy);color:#fff;border:none;font-size:1.1rem;cursor:pointer;z-index:70;
+  opacity:0;pointer-events:none;transition:.25s;box-shadow:0 8px 20px rgba(31,42,77,.35);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--coral);color:#141c36}
+
+/* responsive */
+@media (max-width:860px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    display:none;width:100%;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem;padding:.5rem 0 .2rem}
+  .main-nav a{padding:.6rem .7rem}
+  .header-inner{flex-wrap:wrap}
+}
+@media (min-width:861px){
+  .nav-toggle{display:none}
+  .main-nav{display:block}
+}
+@media (min-width:768px){
+  .hero-grid{grid-template-columns:1.05fr .95fr;gap:2.6rem}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .news{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}
+}
+@media (min-width:1024px){
+  .feature-grid{grid-template-columns:repeat(3,1fr)}
+  .grid{gap:1.35rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="9781次元动漫 首页">
+      <span class="mark" aria-hidden="true">97</span>
+      <span style="color:#fff">9781<span>次元动漫</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#works">新番剧场</a></li>
+        <li><a href="#features">平台特色</a></li>
+        <li><a href="#guide">追番指南</a></li>
+        <li><a href="#news">次元快讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>9781次元动漫：为每一次<em>追番</em>留一盏灯</h1>
+        <p class="lead">9781次元动漫是一个围绕二次元番剧、剧场版与同人创作打造的观赏与讨论空间。这里整理新番播出节奏、分集看点、声优与制作团队情报，也把同好们在深夜补番时的感想认真地收集起来。</p>
+        <ul class="tag-row">
+          <li>新番速递</li>
+          <li>剧场版专题</li>
+          <li>声优与制作</li>
+          <li>同好讨论</li>
+          <li>观番清单</li>
+        </ul>
+        <div style="display:flex;flex-wrap:wrap;gap:.7rem">
+          <a class="btn btn-primary" href="#works">进入新番剧场 →</a>
+          <a class="btn btn-ghost" href="#guide">看追番指南</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>1240+</b><span>收录番剧条目</span></div>
+          <div class="stat"><b>68</b><span>本季连载新番</span></div>
+          <div class="stat"><b>320</b><span>剧场版专题</span></div>
+          <div class="stat"><b>9.2万</b><span>同好月度讨论</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=70" width="900" height="600" alt="9781次元动漫页面主图：夜间书桌上的观影场景与动漫氛围布置">
+        <figcaption>9781次元动漫 · 本季推荐：夜色与星光下的番剧清单</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" class="bg-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">NEW ANIME</span>
+        <h2>本季新番与剧场版推荐</h2>
+        <p>在 9781次元动漫，每一部作品都配有播出节奏、制作阵容与一句话看点。用标签筛选或是直接搜索标题，就能快速找到想追的那一部。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chip-group" id="chipGroup" role="group" aria-label="按类型筛选作品">
+          <button class="chip" data-type="all" aria-pressed="true">全部</button>
+          <button class="chip" data-type="热血" aria-pressed="false">热血</button>
+          <button class="chip" data-type="奇幻" aria-pressed="false">奇幻</button>
+          <button class="chip" data-type="日常" aria-pressed="false">日常</button>
+          <button class="chip" data-type="科幻" aria-pressed="false">科幻</button>
+          <button class="chip" data-type="剧场版" aria-pressed="false">剧场版</button>
+        </div>
+        <form class="search-box" id="searchForm" role="search">
+          <input type="search" id="searchInput" placeholder="搜索番剧名称或关键词" aria-label="搜索番剧">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+
+      <p class="no-result" id="noResult">暂时没有匹配的作品，换一个关键词或标签试试看。</p>
+
+      <div class="grid" id="workGrid">
+        <article class="card" data-type="奇幻" data-title="星蚀回廊的守望者">
+          <div class="thumb"><span class="badge">本季新番</span>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70" alt="星蚀回廊的守望者 番剧封面：夜空下的星轨与回廊剪影" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>星蚀回廊的守望者</h3>
+            <p>一场跨越十二夜的文明旅程，用细腻的作画讲述守望与被守望的故事。</p>
+            <div class="card-meta"><span class="pill">奇幻</span><span class="pill">每周四更新</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♥ <span class="num">1284</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="热血" data-title="赤刃巡航队">
+          <div class="thumb"><span class="badge">高燃</span>
+            <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=640&q=70" alt="赤刃巡航队 动画海报：暖色调的奔跑少年与火星特效" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>赤刃巡航队</h3>
+            <p>年轻驾驶员与老旧机体的第 24 次出击，热血之外多了对成长的追问。</p>
+            <div class="card-meta"><span class="pill">热血</span><span class="pill">每周日更新</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♥ <span class="num">967</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="日常" data-title="午后三点的面包店">
+          <div class="thumb"><span class="badge">治愈</span>
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=640&q=70" alt="午后三点的面包店 番剧封面：玻璃柜中刚出炉的面包与阳光" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>午后三点的面包店</h3>
+            <p>小镇面包店与常客们的慢节奏日常，适合下班后当作一周的收尾。</p>
+            <div class="card-meta"><span class="pill">日常</span><span class="pill">已完结</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♥ <span class="num">1532</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="科幻" data-title="轨道上的第七封信">
+          <div class="thumb"><span class="badge">科幻</span>
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=640&q=70" alt="轨道上的第七封信 封面：深空视角下的蓝色星球与轨道弧线" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>轨道上的第七封信</h3>
+            <p>空间站与地表之间往返的七封书信，串联起一段关于时间差的温柔叙事。</p>
+            <div class="card-meta"><span class="pill">科幻</span><span class="pill">每周六更新</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♥ <span class="num">742</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧场版" data-title="季风中的白鸟">
+          <div class="thumb"><span class="badge">剧场版</span>
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=640&q=70" alt="季风中的白鸟 剧场版视觉图：穿过林间光束飞起的白鸟" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>季风中的白鸟</h3>
+            <p>约 110 分钟的长篇剧场版，以一段夏日旅程收束角色的全部心结。</p>
+            <div class="card-meta"><span class="pill">剧场版</span><span class="pill">限时放映</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♥ <span class="num">2048</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="奇幻" data-title="雾港的炼金学徒">
+          <div class="thumb"><span class="badge">奇幻</span>
+            <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=640&q=70" alt="雾港的炼金学徒 封面：被薄雾笼罩的港口与暖色灯光" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>雾港的炼金学徒</h3>
+            <p>学徒与师傅的十二次实验，把炼金术写成了关于耐心的成长课本。</p>
+            <div class="card-meta"><span class="pill">奇幻</span><span class="pill">每周三更新</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♥ <span class="num">1106</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="热血" data-title="晨星棒球社">
+          <div class="thumb"><span class="badge">热血</span>
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=640&q=70" alt="晨星棒球社 封面：清晨球场上投球的剪影" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>晨星棒球社</h3>
+            <p>九人棒球队的最后一个夏天，把汗水与不甘心一起写进决赛的第九局。</p>
+            <div class="card-meta"><span class="pill">热血</span><span class="pill">已完结</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♥ <span class="num">889</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="科幻" data-title="霓虹雨夜管理局">
+          <div class="thumb"><span class="badge">赛博</span>
+            <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=640&q=70" alt="霓虹雨夜管理局 封面：雨后城市街道与霓虹灯反光" loading="lazy" width="640" height="400">
+          </div>
+          <div class="card-body">
+            <h3>霓虹雨夜管理局</h3>
+            <p>雨夜城市的巡查队故事，配乐与美术是本季最值得反复咀嚼的部分。</p>
+            <div class="card-meta"><span class="pill">科幻</span><span class="pill">每周五更新</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">♥ <span class="num">1361</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">WHY 9781</span>
+        <h2>9781次元动漫为什么适合长期追番</h2>
+        <p>从条目整理到社区氛围，我们更在意的是：让你在信息碎片化的季节里，依然能清楚地知道自己想看什么、正在看什么。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">◎</div>
+          <div>
+            <h3>播出日历清晰</h3>
+            <p>每一部新番都标注首播日期、更新频率与总集数预估，按周排列，避免补番时反复确认进度。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">✦</div>
+          <div>
+            <h3>制作阵容可查</h3>
+            <p>监督、系列构成、角色设计、音乐担当逐项列出，方便你顺着喜欢的创作者寻找相关作品。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">✎</div>
+          <div>
+            <h3>分集看点导览</h3>
+            <p>每集用三行以内的文字记录看点与情绪走向，坚持不剧透原则，只提示观看感受。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">♪</div>
+          <div>
+            <h3>音乐与原声</h3>
+            <p>整理 OP／ED 与插入曲的演唱者、发行信息，帮助你在原声里找回那一幕的记忆。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">⌂</div>
+          <div>
+            <h3>克制的社区氛围</h3>
+            <p>评论以“观感”为主，鼓励具体描述；搬运、引战与无意义刷屏会被及时折叠，讨论更耐读。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">◈</div>
+          <div>
+            <h3>清单与收藏同步</h3>
+            <p>把想看的、在看的、看完的放进不同清单，换设备打开时状态仍在，补番计划不再靠记忆。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" class="bg-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">GUIDE</span>
+        <h2>一份写给新同好的追番指南</h2>
+        <p>很多人第一次打开 9781次元动漫，会先被片单的密度吓到。其实顺着下面这几步，很快就能建立自己的节奏。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="9781次元动漫追番指南配图：几个人围坐讨论观影清单" loading="lazy" width="800" height="520">
+          <figcaption>先定清单，再谈节奏：多数同好都从“每周只看三部”开始。</figcaption>
+        </figure>
+        <div>
+          <h3>四步建立自己的观番节奏</h3>
+          <p>第一步是认领“本季主追”两到三部。新番季同时上线几十部作品，全都要看往往意味着每部都不尽兴。挑一部热血或奇幻作主力，再配一部日常作放松，是最常见的组合；若是时间充裕，可以再加一部剧场版留到周末。</p>
+          <p>第二步是把播出日历和自己的生活节律对齐。周中更新的作品，适合安排在晚饭后的半小时；周末集中的更新，则可以攒在一起连看。9781次元动漫的日历视图会把同一时段的作品归到一组，减少来回翻找。</p>
+          <p>第三步是给每一集留出记录。哪怕只写一句话，写下当时最在意的那个镜头，半年之后回看，会发现很多细节其实早就在暗示结局。我们见过不少同好，正是靠这样的短记录重新找回对某部作品的热爱。</p>
+          <ul class="check-list">
+            <li>本季主追控制在 2～3 部，避免注意力被稀释</li>
+            <li>善用收藏清单区分“想看 / 在看 / 看完”</li>
+            <li>补长番前先看前 3 集，确认节奏是否合拍</li>
+            <li>剧场版单独安排整块时间，别当成零碎消遣</li>
+            <li>讨论时先写观感，少做定性评价，交流更轻松</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">BULLETIN</span>
+        <h2>次元快讯与制作观察</h2>
+        <p>关于档期调整、续作立项与制作访谈的动态，我们会在 9781次元动漫的公告区统一整理，方便你抓住每一条值得关注的变化。</p>
+      </div>
+      <div class="news">
+        <div class="news-item">
+          <time datetime="2026-12-03">2026 / 12 / 03</time>
+          <h3>冬季新番档期公布，多部治愈系集中上线</h3>
+          <p>冬季档期共有 68 部新作确认播出，其中日常与治愈向占了将近三成。多部作品选择在周四晚间错峰上线，追番时段的拥挤有所缓解。</p>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-11-28">2026 / 11 / 28</time>
+          <h3>《星蚀回廊的守望者》确认追加一话特别篇</h3>
+          <p>制作方宣布将追加一集约 45 分钟的特别篇，时间线位于正篇第十二夜之后，会补完配角视角中尚未交代的片段。</p>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-11-21">2026 / 11 / 21</time>
+          <h3>剧场版《季风中的白鸟》延长限时放映</h3>
+          <p>因上座率稳定，原定放映期延长两周。现场将同步展出角色设定原画，观众可在影厅外看到分镜手稿的复制品。</p>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-11-14">2026 / 11 / 14</time>
+          <h3>配乐访谈：雨夜城市主题如何被写出来</h3>
+          <p>《霓虹雨夜管理局》的音乐担当提到，主题旋律最早是在一段未剪完的雨声录音上即兴弹出的，后经多次修改才定稿。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于 9781次元动漫 的常见问题</h2>
+        <p>以下是最常被同好问到的几个问题，如果你还有别的疑问，可以在页脚的反馈入口留言。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">9781次元动漫主要提供什么内容？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div class="faq-a-inner">平台以番剧与剧场版的信息整理为核心，包含播出日历、制作阵容、分集看点、原声信息与同好讨论区，帮助你更高效地规划和回顾自己的观番安排。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新番的更新时间会同步吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div class="faq-a-inner">各作品的播出日历会在官方档期确认后更新，遇到临时调整也会在快讯中说明。若发现某一部的时间有滞后，欢迎通过反馈入口提醒我们。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">评论里可以讨论结局吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div class="faq-a-inner">可以，但请在开头标明剧透范围。涉及关键转折的讨论会被要求加上提示标记，未标记的剧透内容会被折叠处理，以免影响还在补番的同好。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏清单会丢失吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div class="faq-a-inner">收藏状态会绑定账号保存。若你只是临时浏览，我们也提供本地的“稍后观看”记录，方便在不登录的情况下继续上次的清单。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何推荐一部还没被收录的作品？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><div class="faq-a-inner">在页面底部的反馈入口提交作品名称与简介即可。收到后我们会核对基础信息，确认无误后补充到对应的季度条目中。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>把下一部要追的番，留在 9781次元动漫</h2>
+        <p>整理清单、记录观感、和同好交换一句感想——这些小事拼在一起，就是一个完整的追番季。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="openModal">加入观番计划</button>
+          <button class="btn btn-ghost" id="shareBtn">分享给同好</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>9781次元动漫</h4>
+        <p style="font-size:.88rem;margin:0">专注二次元番剧、剧场版与同人创作的信息整理与讨论。用克制而完整的方式，陪你把每一季好的作品看完。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#works">新番剧场</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#guide">追番指南</a></li>
+          <li><a href="#news">次元快讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助中心</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li><a href="#works">标签筛选</a></li>
+          <li><a href="#guide">观番清单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与反馈</h4>
+        <ul>
+          <li><a href="#faq">内容纠错</a></li>
+          <li><a href="#faq">作品推荐</a></li>
+          <li><a href="#faq">合作咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 9781次元动漫 · 本站为动漫资讯与观赏指南平台</span>
+      <span>关键词：9781次元动漫 · 次元动漫 · 新番情报</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">加入观番计划</h3>
+    <p>提交后，我们会把这季的新番日历与观番清单整理好，同步到你的收藏夹。你可以随时在清单中调整想看的作品。</p>
+    <div class="modal-actions">
+      <button class="modal-close" type="button" data-close>稍后再说</button>
+      <button class="modal-ok" type="button" data-close>确认加入</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"9781次元动漫",
+  "alternateName":"9781次元动漫 追番平台",
+  "url":"https://www.9781acg.example/",
+  "description":"9781次元动漫是专注二次元番剧与剧场版观赏的动漫资源站，提供新番情报、分集指引、声优资讯与同好社区讨论。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.9781acg.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"9781次元动漫",
+    "areaServed":"CN"
+  },
+  "dateModified":"2026-12-03"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* ---------- 卡片：点赞 / 收藏 ---------- */
+  document.querySelectorAll('.card').forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var numEl = likeBtn.querySelector('.num');
+        var n = parseInt(numEl.textContent, 10);
+        var liked = likeBtn.classList.toggle('liked');
+        likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+        numEl.textContent = liked ? n + 1 : n - 1;
+        showToast(liked ? '已点赞这部作品' : '已取消点赞');
+      });
+    }
+    var favBtn = card.querySelector('.fav');
+    if(favBtn){
+      favBtn.addEventListener('click', function(){
+        var faved = favBtn.classList.toggle('faved');
+        favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+        favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+        showToast(faved ? '已加入收藏清单' : '已移出收藏清单');
+      });
+    }
+  });
+
+  /* ---------- 标签筛选 ---------- */
+  var chips = document.querySelectorAll('#chipGroup .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var currentType = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var typeOk = (currentType === 'all') || card.getAttribute('data-type') === currentType;
+      var title = card.getAttribute('data-title') || '';
+      var textOk = !currentQuery || title.indexOf(currentQuery) !== -1 ||
+                   card.textContent.indexOf(currentQuery) !== -1;
+      var show = typeOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentType = chip.getAttribute('data-type');
+      applyFilter();
+    });
+  });
+
+  /* ---------- 搜索前端过滤 ---------- */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    currentQuery = searchInput.value.trim();
+    applyFilter();
+    showToast(currentQuery ? '已按「' + currentQuery + '」筛选' : '已显示全部作品');
+  });
+  searchInput.addEventListener('input', function(){
+    currentQuery = searchInput.value.trim();
+    applyFilter();
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var modal = document.getElementById('modal');
+  document.getElementById('openModal').addEventListener('click', function(){
+    modal.classList.add('show');
+  });
+  modal.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      modal.classList.remove('show');
+      if(btn.classList.contains('modal-ok')) showToast('已加入本季观番计划');
+    });
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+
+  /* ---------- 分享 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(location.href).then(function(){
+        showToast('页面链接已复制，快去分享给同好');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = mainNav.querySelectorAll('a');
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = '#' + en.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === id);
+          });
+        }
+      });
+    }, {rootMargin:'-40% 0px -55% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
