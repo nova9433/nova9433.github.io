@@ -1,0 +1,864 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>布鲁可积木人动画_积木人动画系列解析_布鲁可动画角色与故事看点</title>
+<meta name="description" content="布鲁可积木人动画品牌官方页面，介绍积木人动画系列短片、角色设定、故事看点与观看方式，带你看懂布鲁可积木人动画的魅力与创意玩法。">
+<meta name="keywords" content="布鲁可积木人动画,积木人动画系列,布鲁可动画角色,积木人动画短片">
+<link rel="canonical" href="https://www.example-blockman.com/">
+<meta property="og:title" content="布鲁可积木人动画_积木人动画系列解析">
+<meta property="og:description" content="布鲁可积木人动画官方品牌页，积木人动画系列角色、剧情看点、观看与拼搭玩法一站了解。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "布鲁可积木人动画",
+  "url": "https://www.example-blockman.com/",
+  "description": "布鲁可积木人动画品牌官方网站，呈现积木人动画系列短片、角色设定、故事看点与互动创意玩法。",
+  "slogan": "小小积木人，大大动画梦",
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "布鲁可积木人动画",
+  "url": "https://www.example-blockman.com/",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --brand:#1f5fd6;
+  --brand-dark:#123a8a;
+  --brand-light:#e8f0ff;
+  --accent:#ff8a1f;
+  --accent-soft:#fff2e2;
+  --ink:#16202e;
+  --ink-soft:#4a5a70;
+  --line:#d8e0ec;
+  --bg:#f5f8fe;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(18,58,138,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand-dark)}
+.logo-mark{
+  width:38px;height:38px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#5b9cff 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.72rem;font-weight:800;line-height:1;
+  box-shadow:0 4px 12px rgba(31,95,214,.35);
+}
+nav.main ul{display:flex;list-style:none;margin:0;padding:0;gap:.25rem}
+nav.main a{display:block;padding:.5rem .7rem;border-radius:8px;font-size:.94rem;color:var(--ink-soft);font-weight:600}
+nav.main a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+nav.main a[aria-current="page"]{color:var(--brand-dark);background:var(--brand-light)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;font-weight:700;cursor:pointer;
+}
+.header-cta{
+  background:var(--brand);color:#fff;border:none;border-radius:999px;padding:.55rem 1.1rem;
+  font-weight:700;font-size:.9rem;cursor:pointer;transition:transform .2s ease,background .2s ease;
+}
+.header-cta:hover{background:var(--brand-dark);transform:translateY(-1px)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(circle at 85% 10%,#dfeaff 0%,transparent 55%),
+             linear-gradient(160deg,#f7fbff 0%,#eef4ff 55%,#fff4e8 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:999px;padding:.28rem .85rem;font-size:.82rem;font-weight:700;
+  box-shadow:var(--shadow);
+}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;margin:.85rem 0 .8rem;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--brand);position:relative;white-space:nowrap}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);max-width:44ch;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:999px;padding:.72rem 1.5rem;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:all .2s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,95,214,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-light);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats div span{font-size:.84rem;color:var(--ink-soft)}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:0 22px 50px rgba(18,58,138,.22);border:6px solid #fff}
+.floating-chip{
+  position:absolute;background:#fff;border-radius:14px;box-shadow:var(--shadow);
+  padding:.55rem .85rem;font-size:.82rem;font-weight:700;display:flex;align-items:center;gap:.45rem;
+  animation:floatY 4.5s ease-in-out infinite;
+}
+.chip-a{top:-14px;left:-10px;color:var(--brand-dark)}
+.chip-b{bottom:-16px;right:6px;color:#a34a00;background:var(--accent-soft);animation-delay:1.4s}
+@keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:64ch;margin-bottom:1.8rem}
+.eyebrow{font-size:.82rem;font-weight:800;letter-spacing:.16em;color:var(--brand);text-transform:uppercase;margin:0 0 .4rem}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.3;margin:0 0 .7rem;letter-spacing:-.01em}
+.section-head p{color:var(--ink-soft);margin:0;font-size:1rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* cards grid */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9cdf3}
+.card .thumb{aspect-ratio:16/10;background:var(--brand-light);overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-tag{
+  align-self:flex-start;font-size:.74rem;font-weight:800;letter-spacing:.06em;
+  background:var(--brand-light);color:var(--brand-dark);border-radius:999px;padding:.2rem .6rem;
+}
+.card h3{font-size:1.06rem;margin:0;line-height:1.45}
+.card p{font-size:.9rem;color:var(--ink-soft);margin:0}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding-top:.6rem;border-top:1px dashed var(--line)}
+.mini-actions{display:flex;gap:.4rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);border-radius:999px;padding:.28rem .7rem;font-size:.8rem;font-weight:700;cursor:pointer;
+  transition:all .2s ease;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.icon-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.saved{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* filter bar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.42rem .95rem;font-size:.86rem;font-weight:700;cursor:pointer;transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,95,214,.25)}
+.search-box{position:relative;flex:1 1 240px;max-width:340px}
+.search-box input{
+  width:100%;border:1px solid var(--line);border-radius:999px;padding:.55rem 2.4rem .55rem 1rem;
+  font-size:.9rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,95,214,.15)}
+.search-box svg{position:absolute;right:.85rem;top:50%;transform:translateY(-50%);width:16px;height:16px;fill:none;stroke:var(--ink-soft);stroke-width:2}
+.result-note{font-size:.85rem;color:var(--ink-soft);margin:0 0 1rem}
+.no-result{display:none;text-align:center;color:var(--ink-soft);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* about split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split h3{font-size:1.15rem;margin:1.2rem 0 .3rem}
+.split p{color:var(--ink-soft);margin:0 0 .8rem}
+.fact-list{list-style:none;margin:1.1rem 0 0;padding:0;display:grid;gap:.6rem}
+.fact-list li{display:flex;gap:.6rem;font-size:.92rem;color:var(--ink-soft)}
+.fact-list li::before{content:"◆";color:var(--accent);font-size:.7rem;line-height:1.9}
+
+/* timeline */
+.timeline{position:relative;margin-top:1rem;padding-left:1.6rem;border-left:2px solid var(--line)}
+.timeline-item{position:relative;padding:0 0 1.5rem 1rem}
+.timeline-item::before{
+  content:"";position:absolute;left:-2.1rem;top:.45rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline-item h3{margin:0 0 .25rem;font-size:1.02rem}
+.timeline-item .step{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.08em}
+.timeline-item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 1.1rem;
+  transition:border-color .2s ease,box-shadow .2s ease;
+}
+details[open]{border-color:#b9cdf3;box-shadow:var(--shadow)}
+details summary{
+  cursor:pointer;font-weight:700;padding:.95rem 0;list-style:none;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;font-size:.98rem;
+}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";font-size:1.3rem;color:var(--brand);line-height:1;transition:transform .2s ease}
+details[open] summary::after{content:"−"}
+details .answer{padding:0 0 1rem;color:var(--ink-soft);font-size:.92rem;margin:0}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 55%,#3f7ce4);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3rem);text-align:center;
+  box-shadow:0 20px 45px rgba(18,58,138,.28);
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem}
+.cta-band p{color:#dbe7ff;max-width:56ch;margin:0 auto 1.4rem}
+.cta-band .btn-ghost{background:#fff;border-color:#fff;color:var(--brand-dark)}
+.cta-band .btn-primary{background:var(--accent);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.cta-band .btn-primary:hover{background:#e97a10}
+
+/* footer */
+footer.site{background:#0f1b30;color:#c3d0e4;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+footer a{color:#c3d0e4;font-size:.88rem}
+footer a:hover{color:#fff}
+footer p{font-size:.86rem;line-height:1.8;margin:0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8ea2bd;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#0f1b30;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:all .3s ease;z-index:120;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,27,48,.6);display:none;place-items:center;z-index:130;padding:1.2rem;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin:0 0 .5rem;font-size:1.15rem}
+.modal p{font-size:.92rem;color:var(--ink-soft);margin:0 0 1.1rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.back-top{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(31,95,214,.4);opacity:0;pointer-events:none;transition:all .3s ease;z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-media{order:-1}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .nav-wrap{flex-wrap:wrap}
+  nav.main{flex-basis:100%;display:none;order:3}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem;padding:.5rem 0 .8rem;border-top:1px solid var(--line);margin-top:.5rem}
+  nav.main a{padding:.6rem .7rem}
+  .header-cta{display:none}
+  .hero-stats{gap:1.1rem}
+  .hero-stats div strong{font-size:1.25rem}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="布鲁可积木人动画首页">
+      <span class="logo-mark" aria-hidden="true">布鲁可</span>
+      布鲁可积木人动画
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#series">动画系列</a></li>
+        <li><a href="#characters">角色档案</a></li>
+        <li><a href="#behind">幕后创作</a></li>
+        <li><a href="#play">拼搭与观看</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" id="shareBtn">分享页面</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge"><i aria-hidden="true"></i>布鲁可积木人动画 · 品牌官方</span>
+        <h1>让每一块积木，都成为<em>布鲁可积木人动画</em>的主角</h1>
+        <p class="lead">从一块方砖到一段故事，布鲁可积木人动画用短小精悍的动画片段，把积木人的拼搭、冒险与友情讲给每一个爱动手的你听。今天，我们把片场、角色与幕后一次打开。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">观看动画系列</a>
+          <a class="btn btn-ghost" href="#characters">认识积木人角色</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>26+</strong><span>动画短片段落</span></div>
+          <div><strong>12</strong><span>积木人主角设定</span></div>
+          <div><strong>4大</strong><span>主题故事线</span></div>
+          <div><strong>3—8岁</strong><span>亲子观看推荐</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=900&q=70" alt="布鲁可积木人动画主角在彩色积木场景中冒险的画面">
+        <span class="floating-chip chip-a">🎬 每集 3 分钟，节奏明快</span>
+        <span class="floating-chip chip-b">🧱 动画与拼搭同步玩法</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="series">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Animation Series</p>
+        <h2>布鲁可积木人动画系列一览</h2>
+        <p>不同主题的积木人动画短片，围绕拼搭、伙伴、探索与成长展开。每一部都能直接对应一套积木人玩具，看完动画就能动手还原场景，让故事继续生长。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="动画主题筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="adventure" aria-pressed="false">冒险探索</button>
+          <button class="chip" data-filter="friendship" aria-pressed="false">伙伴友情</button>
+          <button class="chip" data-filter="science" aria-pressed="false">创意科技</button>
+          <button class="chip" data-filter="growth" aria-pressed="false">成长日常</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索动画系列</label>
+          <input id="searchInput" type="search" placeholder="搜索动画系列或角色名…" autocomplete="off">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">当前展示全部 6 部积木人动画系列。</p>
+
+      <div class="cards" id="seriesGrid">
+        <article class="card" data-cat="adventure" data-keywords="星际 冒险 探索 积木人动画 太空站">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=700&q=70" alt="积木人动画星际迷航篇中的太空站拼搭场景"></div>
+          <div class="card-body">
+            <span class="card-tag">冒险探索</span>
+            <h3>积木人动画·星际迷航篇</h3>
+            <p>积木人小队搭乘自制飞船穿越星环，在未知星球上重建基地。故事把拼搭步骤融进剧情节点，边看边搭不冷场。</p>
+            <div class="card-foot">
+              <div class="mini-actions">
+                <button class="icon-btn like" data-count="326" aria-pressed="false">👍 <span>326</span></button>
+                <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              </div>
+              <span style="font-size:.78rem;color:#8b9ab0">共 6 集</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="friendship" data-keywords="积木街 友情 伙伴 积木人动画 糖果店">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1558877385-81a1c7e67d72?auto=format&fit=crop&w=700&q=70" alt="积木人动画积木街篇里小伙伴们合作搭建糖果店"></div>
+          <div class="card-body">
+            <span class="card-tag">伙伴友情</span>
+            <h3>积木人动画·积木街日常</h3>
+            <p>在一条由彩色积木拼成的街道上，积木人邻居们用合作解决小麻烦。糖果店的主意听起来不错，直到原料不够用。</p>
+            <div class="card-foot">
+              <div class="mini-actions">
+                <button class="icon-btn like" data-count="248" aria-pressed="false">👍 <span>248</span></button>
+                <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              </div>
+              <span style="font-size:.78rem;color:#8b9ab0">共 5 集</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="science" data-keywords="积木人动画 实验室 创意 科技 发明">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?auto=format&fit=crop&w=700&q=70" alt="积木人动画实验室篇中积木人小发明家调试装置"></div>
+          <div class="card-body">
+            <span class="card-tag">创意科技</span>
+            <h3>积木人动画·积木实验室</h3>
+            <p>小发明家把齿轮、连杆和彩色积木组合成会动的装置，每一次失败都是下一次灵感的起点。适合喜欢动手拆装的观众。</p>
+            <div class="card-foot">
+              <div class="mini-actions">
+                <button class="icon-btn like" data-count="412" aria-pressed="false">👍 <span>412</span></button>
+                <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              </div>
+              <span style="font-size:.78rem;color:#8b9ab0">共 4 集</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="growth" data-keywords="积木人动画 成长 校园 第一次 舞台">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=70" alt="积木人动画成长篇里积木人在教室舞台上表演"></div>
+          <div class="card-body">
+            <span class="card-tag">成长日常</span>
+            <h3>积木人动画·第一次登台</h3>
+            <p>从紧张到自信，积木人小朋友在舞台上完成了自己的第一次演出。轻量的叙事节奏，很适合作为亲子共看的睡前片段。</p>
+            <div class="card-foot">
+              <div class="mini-actions">
+                <button class="icon-btn like" data-count="187" aria-pressed="false">👍 <span>187</span></button>
+                <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              </div>
+              <span style="font-size:.78rem;color:#8b9ab0">共 4 集</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="adventure" data-keywords="积木人动画 寻宝 地图 团队 合作">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=70" alt="积木人动画寻宝篇里积木人围看手绘地图"></div>
+          <div class="card-body">
+            <span class="card-tag">冒险探索</span>
+            <h3>积木人动画·拼图寻宝记</h3>
+            <p>一张被撕成四块的藏宝图，把积木人小队带进拼图峡谷。合作、分工与取舍，是这一部动画藏得最深的小主题。</p>
+            <div class="card-foot">
+              <div class="mini-actions">
+                <button class="icon-btn like" data-count="295" aria-pressed="false">👍 <span>295</span></button>
+                <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              </div>
+              <span style="font-size:.78rem;color:#8b9ab0">共 4 集</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="friendship" data-keywords="积木人动画 小剧场 音乐 节奏 角色">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=700&q=70" alt="积木人动画小剧场里积木人角色随着音乐舞动"></div>
+          <div class="card-body">
+            <span class="card-tag">伙伴友情</span>
+            <h3>积木人动画·积木小剧场</h3>
+            <p>把积木人角色排进小剧场，配合轻快的节奏乐，讲述一段关于倾听与表达的小故事。每个片段都能单独成为角色短片。</p>
+            <div class="card-foot">
+              <div class="mini-actions">
+                <button class="icon-btn like" data-count="203" aria-pressed="false">👍 <span>203</span></button>
+                <button class="icon-btn save" aria-pressed="false">☆ 收藏</button>
+              </div>
+              <span style="font-size:.78rem;color:#8b9ab0">共 3 集</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的动画系列，试试「星际」「实验室」或「寻宝」等关键词。</div>
+    </div>
+  </section>
+
+  <section class="alt" id="characters">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Characters</p>
+        <h2>布鲁可积木人动画角色档案</h2>
+        <p>角色是积木人动画的记忆点。我们从造型轮廓、性格标签到常用道具，把主要积木人角色整理成一份可直接查阅的档案，方便你在观看时快速对上号。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=700&q=70" alt="布鲁可积木人动画主角阿蓝的蓝色积木人造型"></div>
+          <div class="card-body">
+            <span class="card-tag">主角</span>
+            <h3>阿蓝 · 蓝色探索者</h3>
+            <p>行动力最强的积木人，习惯先出发再想路线。标志是蓝色头盔与随身小工具包，负责把队伍从迷路带回正轨。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1600612253971-422e7f7faeb6?auto=format&fit=crop&w=700&q=70" alt="布鲁可积木人动画角色小橙的橙色积木机器人造型"></div>
+          <div class="card-body">
+            <span class="card-tag">发明家</span>
+            <h3>小橙 · 积木实验室主管</h3>
+            <p>热爱拆装与改造，擅长把普通积木拼成带机关的装置。说话语速快，常把简单问题讲成一场小型技术发布会。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1552058544-f2b08422138a?auto=format&fit=crop&w=700&q=70" alt="布鲁可积木人动画角色灰灰的灰色积木人造型"></div>
+          <div class="card-body">
+            <span class="card-tag">观察者</span>
+            <h3>灰灰 · 冷静的观察者</h3>
+            <p>话不多，但总能提前发现场景里的关键细节。在积木人动画里常扮演提示者，一句轻描淡写的提醒就能扭转局势。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1595152772835-219674b2a8a6?auto=format&fit=crop&w=700&q=70" alt="布鲁可积木人动画角色朵朵的粉色积木人造型"></div>
+          <div class="card-body">
+            <span class="card-tag">讲述者</span>
+            <h3>朵朵 · 故事的讲述者</h3>
+            <p>喜欢用积木搭建小舞台，把一天的经历编成短片。她的出现往往意味着剧情进入温柔而明亮的段落。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="behind">
+    <div class="container split">
+      <div>
+        <p class="eyebrow">Behind the Scenes</p>
+        <h2>布鲁可积木人动画是怎么拍出来的</h2>
+        <p>积木人动画的难度不在画面复杂，而在「让方块有表情」。从镜头脚本到积木微距拍摄，每一步都要兼顾可玩性与可看性，确保观众既能看懂故事，也能照着动画去拼搭。</p>
+        <h3>第一步：给每一集一个可搭的目标</h3>
+        <p>每一集布鲁可积木人动画在立项时就先确定最终的积木造型，脚本围绕这个造型展开冲突与解决。观众看完后，手边正好有一套能够还原的积木人。</p>
+        <h3>第二步：把动作拆成拼搭节奏</h3>
+        <p>动画里的每个转折，都尽量对应一次拼搭动作：加一块、换一块、连一根。这样镜头节奏与动手节奏互相咬合，观影体验不松散。</p>
+        <h3>第三步：用定格拍出真实手感</h3>
+        <p>积木人动画采用逐格拍摄，保留拼接处的轻微错位与光影变化。这些细节让人一眼分辨出这是积木，而不是光滑的三维模型。</p>
+        <ul class="fact-list">
+          <li>单集平均工时约 120 小时，含场景搭建与逐格拍摄</li>
+          <li>每部系列至少准备 3 套备份积木，应对拍摄损耗</li>
+          <li>角色配音全部由动画团队自行完成，保持统一语气</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1587560699334-cc4ff634909a?auto=format&fit=crop&w=900&q=70" alt="积木人动画幕后：工作人员正在为定格拍摄摆放积木人角色">
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="play">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Watch &amp; Build</p>
+        <h2>观看与拼搭的四个步骤</h2>
+        <p>布鲁可积木人动画不只是看，它更像一份可以照着做的说明书。跟着下面四个步骤，把屏幕里的故事搬到你自己的桌面上。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="step">STEP 01</span>
+          <h3>先选一部主题动画</h3>
+          <p>按冒险、友情、科技或成长四类主题选片，单集时长短、信息密度适中，适合一次看一到两集，把注意力留给后面的动手环节。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="step">STEP 02</span>
+          <h3>对照积木人角色清点零件</h3>
+          <p>观看时记下主角用到的关键零件与配色，再对照手边的积木套件清点。这个环节能帮助把动画记忆转成动手记忆。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="step">STEP 03</span>
+          <h3>按镜头顺序拼搭场景</h3>
+          <p>动画里的场景是分阶段搭起来的，拼搭也照这个顺序来：先地面，再主体，最后加小道具。中途不必一次完成，分段更轻松。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="step">STEP 04</span>
+          <h3>拍一段属于你的积木人动画</h3>
+          <p>摆好积木人，用手机固定机位逐格拍摄，每移动一次拍一张。哪怕只有十几帧，也能得到一段有呼吸感的积木人动画。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2>关于布鲁可积木人动画的常见问题</h2>
+        <p>我们整理了观众最常问到的问题，涵盖适龄、观看方式、拼搭配合与内容更新节奏。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>布鲁可积木人动画适合几岁观看？</summary>
+          <p class="answer">积木人动画的主要观众为 3 至 8 岁儿童及其家长。画面色彩明快、单集节奏紧凑，低龄段不会因信息量过大而分心，高龄段也能在拼搭环节找到乐趣。</p>
+        </details>
+        <details>
+          <summary>每一集动画多长，是否适合睡前观看？</summary>
+          <p class="answer">多数单集时长在三分钟左右，一个主题系列通常包含三到六集。由于情节收束快、结尾偏向轻松，适合睡前来一到两集，但建议在光线下观看以保护视力。</p>
+        </details>
+        <details>
+          <summary>不看动画可以直接拼搭吗？</summary>
+          <p class="answer">可以。积木人动画与拼搭是两条并行的快乐路径，动画提供故事背景，拼搭提供动手反馈。只拼不看依然成立，只是少了角色出场时的惊喜感。</p>
+        </details>
+        <details>
+          <summary>动画里的角色和积木人套件如何对应？</summary>
+          <p class="answer">每个主题系列都对应一组角色与场景零件，动画中出现的配色与造型会尽量与套件保持一致，便于观众对照还原。若零件有轻微差异，属于版本更新的正常情况。</p>
+        </details>
+        <details>
+          <summary>如何自己拍一段积木人动画？</summary>
+          <p class="answer">固定手机或相机机位，保持光线稳定，每次只移动一个积木人部位的少量距离并拍一张照片，最后用定格动画工具串联即可。入门阶段建议先用 12 帧左右完成一个简单动作。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="container">
+      <div class="cta-band">
+        <h2>把你的积木人故事，交给布鲁可积木人动画</h2>
+        <p>我们正在征集观众自制的积木人动画短片与角色创意。无论是三秒的翻跟头，还是六十秒的小剧场，都欢迎投稿参与。被选中的作品将获得展示机会与制作团队的一对一反馈。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-primary" id="submitBtn">我要投稿</button>
+          <button class="btn btn-ghost" id="copyBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>布鲁可积木人动画</h3>
+        <p>以积木人为角色、以拼搭为线索的动画短片品牌。我们相信，当积木动起来的那一刻，想象力和动手能力就同时被点亮。</p>
+      </div>
+      <div>
+        <h3>动画内容</h3>
+        <ul>
+          <li><a href="#series">积木人动画系列</a></li>
+          <li><a href="#characters">角色档案</a></li>
+          <li><a href="#behind">幕后创作</a></li>
+          <li><a href="#play">观看与拼搭</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>互动支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">短片投稿</a></li>
+          <li><a href="#top">回到页首</a></li>
+          <li><a href="#series">主题筛选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与合作</h3>
+        <ul>
+          <li><a href="#join">创意投稿通道</a></li>
+          <li><a href="#behind">内容合作咨询</a></li>
+          <li><a href="#characters">角色授权说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 布鲁可积木人动画 · 品牌官方网站</span>
+      <span>关键词：布鲁可积木人动画 · 积木人动画系列 · 布鲁可动画角色</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿入口已开启</h3>
+    <p id="modalText">请将你的积木人动画短片（建议 60 秒内）与角色设定说明发送至动画团队邮箱，并留下联系方式。团队会在 7 个工作日内给出反馈。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalCancel">关闭</button>
+      <button class="btn btn-primary" id="modalConfirm">已了解</button>
+    </div>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 标签筛选 + 搜索联动 */
+  var grid = document.getElementById('seriesGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var resultNote = document.getElementById('resultNote');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.getAttribute('data-cat') === activeFilter;
+      var text = (card.textContent + ' ' + card.getAttribute('data-keywords')).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    resultNote.textContent = '当前展示 ' + shown + ' 部积木人动画系列。';
+    noResult.style.display = shown ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.icon-btn');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        span.textContent = base;
+        toast('已取消点赞');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        span.textContent = base + 1;
+        toast('已为这部积木人动画点赞');
+      }
+    }
+    if(btn.classList.contains('save')){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        toast('已收藏这部积木人动画系列');
+      }
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('页面链接已复制');
+      }, function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      toast('当前浏览器不支持自动复制');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'布鲁可积木人动画', text:'布鲁可积木人动画系列、角色与幕后全解析', url:url}).catch(function(){});
+    }else{
+      toast('分享链接：' + url);
+    }
+  });
+
+  /* 投稿弹窗 */
+  var mask = document.getElementById('modalMask');
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    mask.classList.add('open');
+  });
+  document.getElementById('modalCancel').addEventListener('click', function(){
+    mask.classList.remove('open');
+  });
+  document.getElementById('modalConfirm').addEventListener('click', function(){
+    mask.classList.remove('open');
+    toast('感谢关注，我们期待你的积木人动画短片');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) mask.classList.remove('open');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') mask.classList.remove('open');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      backTop.classList.add('show');
+    }else{
+      backTop.classList.remove('show');
+    }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航当前区块高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            if(a.getAttribute('href') === '#' + en.target.id){
+              a.setAttribute('aria-current','page');
+            }else{
+              a.removeAttribute('aria-current');
+            }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
